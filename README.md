@@ -13,7 +13,15 @@ Full-Stack Developer · Ruby on Rails · React · ERP & Integrations
 
 [LinkedIn](https://www.linkedin.com/in/alexappelt-514bba177/) · [Email](mailto:alexappelt6501@gmail.com)
 
-<p>
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=alexappelt&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=alexappelt&layout=compact&langs_count=6&theme=transparent&hide_border=true" alt="Most used languages" />
+<p align="center">
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=alexappelt&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true"
+    alt="GitHub Stats"
+  />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexappelt&layout=compact&langs_count=6&theme=transparent&hide_border=true"
+    alt="Most Used Languages"
+  />
 </p>
