@@ -16,11 +16,13 @@ Full-Stack Developer · Ruby on Rails · React · ERP & Integrations
 <p align="center">
   <img
     height="165"
-    src="https://github-readme-stats.vercel.app/api?username=alexappelt&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true"
+    width="49%"
+    src="https://github-readme-stats.vercel.app/api?username=alexappelt&show_icons=true&theme=transparent&hide_border=true"
     alt="GitHub Stats"
   />
   <img
     height="165"
+    width="49%"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexappelt&layout=compact&langs_count=6&theme=transparent&hide_border=true"
     alt="Most Used Languages"
   />
